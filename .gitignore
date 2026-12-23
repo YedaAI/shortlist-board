@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+.vercel/
+evals/results/*.tmp.json
+.DS_Store
+.local-db/
+.esm-check/
+test-results/
+playwright-report/

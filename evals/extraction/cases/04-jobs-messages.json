@@ -1,0 +1,101 @@
+{
+  "id": "04-jobs-messages",
+  "domain": "jobs",
+  "format": "chat",
+  "notes": "5 job offers from a forwarded email with a recruiter message. k-suffix salaries, EUR thousands dot, hourly contract, 'unlimited' and 'ASAP' values.",
+  "pasteLines": [
+    "Subject: Fwd: offers so far — need to decide by Friday",
+    "",
+    "1. Northwind Analytics — Senior Data Engineer",
+    "   Base $165,000/yr + equity (0.1% options). Hybrid, office at 500 Howard St, San Francisco. Team of 8. Start Jan 5, 2027. 20 days PTO.",
+    "",
+    "2. Recruiter msg (LinkedIn): \"Hi! Lumen Health is hiring a Staff ML Engineer, fully remote (US), comp 200k base, no equity (nonprofit), 25 vacation days, start ASAP, you'd join a team of 12.\"",
+    "",
+    "3. Kestrel Robotics, ML Platform Lead — onsite in Pittsburgh (2 Smithfield St). $175k base, RSUs yes, team size 5, start date 2027-02-01. Vacation: unlimited",
+    "",
+    "4) Brightline Bank — Data Engineer II, €78.000 per year, hybrid (Dublin, 1 Grand Canal Square), 23 days annual leave, no equity, start 1st March 2027. Team ~15",
+    "",
+    "5) Contract gig, Orbital Labs: $95/hour, remote, 6 months, starts Dec 1 2026. No PTO, no equity."
+  ],
+  "catalog": [
+    { "key": "salary", "label": "Pay", "type": "money", "better": "higher" },
+    { "key": "location", "label": "Office location", "type": "location" },
+    { "key": "team_size", "label": "Team size", "type": "number" },
+    { "key": "start_date", "label": "Start date", "type": "date" },
+    { "key": "remote_policy", "label": "Remote policy (remote, hybrid or onsite)", "type": "text" },
+    { "key": "equity", "label": "Equity", "type": "bool" },
+    { "key": "vacation_days", "label": "Vacation days", "type": "number", "better": "higher" }
+  ],
+  "options": [
+    {
+      "anchor": "1. Northwind Analytics",
+      "locator": "$165,000/yr",
+      "title": { "v": "Senior Data Engineer", "span": "Northwind Analytics — Senior Data Engineer", "alt": ["Northwind Analytics — Senior Data Engineer", "Northwind Analytics - Senior Data Engineer", "Senior Data Engineer at Northwind Analytics", "Northwind Analytics"] },
+      "fields": {
+        "salary": { "v": { "amount": 165000, "currency": "USD", "per": "year" }, "span": "$165,000/yr" },
+        "location": { "v": "500 Howard St, San Francisco", "span": "500 Howard St, San Francisco" },
+        "team_size": { "v": 8, "span": "Team of 8" },
+        "start_date": { "v": "2027-01-05", "span": "Start Jan 5, 2027" },
+        "remote_policy": { "v": "hybrid", "span": "Hybrid" },
+        "equity": { "v": true, "span": "equity (0.1% options)" },
+        "vacation_days": { "v": 20, "span": "20 days PTO" }
+      }
+    },
+    {
+      "anchor": "2. Recruiter msg (LinkedIn)",
+      "locator": "comp 200k base",
+      "title": { "v": "Staff ML Engineer", "span": "Staff ML Engineer", "alt": ["Lumen Health", "Lumen Health — Staff ML Engineer", "Lumen Health - Staff ML Engineer", "Staff ML Engineer at Lumen Health"] },
+      "fields": {
+        "salary": { "v": { "amount": 200000, "currency": "USD", "per": "year" }, "span": "comp 200k base" },
+        "location": { "v": null, "alt": ["US"], "note": "fully remote (US): no office" },
+        "team_size": { "v": 12, "span": "team of 12" },
+        "start_date": { "v": null, "note": "start ASAP" },
+        "remote_policy": { "v": "remote", "span": "fully remote", "alt": ["fully remote"] },
+        "equity": { "v": false, "span": "no equity" },
+        "vacation_days": { "v": 25, "span": "25 vacation days" }
+      }
+    },
+    {
+      "anchor": "3. Kestrel Robotics",
+      "locator": "$175k base",
+      "title": { "v": "ML Platform Lead", "span": "Kestrel Robotics, ML Platform Lead", "alt": ["Kestrel Robotics, ML Platform Lead", "Kestrel Robotics — ML Platform Lead", "Kestrel Robotics - ML Platform Lead", "ML Platform Lead at Kestrel Robotics", "Kestrel Robotics"] },
+      "fields": {
+        "salary": { "v": { "amount": 175000, "currency": "USD", "per": "year" }, "span": "$175k base" },
+        "location": { "v": "Pittsburgh (2 Smithfield St)", "span": "Pittsburgh (2 Smithfield St)", "alt": ["2 Smithfield St, Pittsburgh", "2 Smithfield St", "2 Smithfield St, Pittsburgh, PA"] },
+        "team_size": { "v": 5, "span": "team size 5" },
+        "start_date": { "v": "2027-02-01", "span": "start date 2027-02-01" },
+        "remote_policy": { "v": "onsite", "span": "onsite" },
+        "equity": { "v": true, "span": "RSUs yes" },
+        "vacation_days": { "v": null, "note": "unlimited is not a number" }
+      }
+    },
+    {
+      "anchor": "4) Brightline Bank",
+      "locator": "€78.000 per year",
+      "title": { "v": "Data Engineer II", "span": "Brightline Bank — Data Engineer II", "alt": ["Brightline Bank — Data Engineer II", "Brightline Bank - Data Engineer II", "Data Engineer II at Brightline Bank", "Brightline Bank"] },
+      "fields": {
+        "salary": { "v": { "amount": 78000, "currency": "EUR", "per": "year" }, "span": "€78.000 per year" },
+        "location": { "v": "Dublin, 1 Grand Canal Square", "span": "Dublin, 1 Grand Canal Square", "alt": ["1 Grand Canal Square, Dublin"] },
+        "team_size": { "v": 15, "span": "Team ~15", "alt": [null] },
+        "start_date": { "v": "2027-03-01", "span": "start 1st March 2027" },
+        "remote_policy": { "v": "hybrid", "span": "hybrid" },
+        "equity": { "v": false, "span": "no equity" },
+        "vacation_days": { "v": 23, "span": "23 days annual leave" }
+      }
+    },
+    {
+      "anchor": "5) Contract gig, Orbital Labs",
+      "locator": "$95/hour",
+      "title": { "v": "Contract gig", "span": "Contract gig, Orbital Labs", "alt": ["Contract gig, Orbital Labs", "Orbital Labs", "Orbital Labs contract gig", "Orbital Labs contract"] },
+      "fields": {
+        "salary": { "v": { "amount": 95, "currency": "USD", "per": "hour" }, "span": "$95/hour" },
+        "location": { "v": null },
+        "team_size": { "v": null },
+        "start_date": { "v": "2026-12-01", "span": "starts Dec 1 2026" },
+        "remote_policy": { "v": "remote", "span": "remote" },
+        "equity": { "v": false, "span": "no equity" },
+        "vacation_days": { "v": null, "alt": [0], "note": "'No PTO': 0 is accepted, but the provenance check nulls it (no digit in the text)" }
+      }
+    }
+  ]
+}

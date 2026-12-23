@@ -1,0 +1,13 @@
+{
+  "id": "caterers",
+  "title": "Wedding caterers",
+  "currency": "USD",
+  "catalog": [
+    { "key": "price_per_person", "label": "Price per person", "type": "money", "unit": "USD per person", "better": "lower" },
+    { "key": "max_guests", "label": "Max guests", "type": "number", "better": "higher" },
+    { "key": "vegan_options", "label": "Vegan options", "type": "bool" },
+    { "key": "deposit_percent", "label": "Deposit", "type": "number", "unit": "%", "better": "lower" },
+    { "key": "tasting_included", "label": "Tasting included", "type": "bool" },
+    { "key": "cuisine", "label": "Cuisine", "type": "text", "values": ["Italian", "Indian", "Californian", "Barbecue"] }
+  ]
+}

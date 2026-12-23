@@ -1,0 +1,97 @@
+{
+  "id": "02-stays-chat",
+  "domain": "stays",
+  "format": "chat",
+  "notes": "5 short stays from a group chat. CHF/EUR/USD, replies between options, a typo, dates with and without a year.",
+  "pasteLines": [
+    "[10/11/26, 19:02] Maya: ok here are the places for the ski weekend 👇",
+    "[10/11/26, 19:03] Maya: 1) Chalet Edelweiss, Dorfstrasse 12, 3920 Zermatt. CHF 420/night, sleeps 8, 4.8★. Jan 15-18 2027 is free. Free cancellation until Jan 1. Breakfast not included",
+    "[10/11/26, 19:05] Ben: pricey but nice",
+    "[10/11/26, 19:06] Maya: 2) Alpenrose apartment – €310 a night, sleeps 6, rated 4.5, Hauptstrasse 5, 6561 Ischgl, Austria. Dates Jan 15–18. Non-refundable!! breakfast included",
+    "[10/11/26, 19:08] Lior: what about the one i sent?",
+    "[10/11/26, 19:08] Lior: Hotel Bergblick, 290 eur/nt for a family room (sleeps 4), breakfast incl., free cancelation, 4.2 stars. Address: Bergweg 3, Lech. 15/01/2027 - 18/01/2027",
+    "[10/11/26, 19:10] Maya: 3) cabin \"Fox Den\" on airbnb, $260/night, sleeps 10, no rating yet, Jan 15-18 2027, free cancellation. Address not shown until booking",
+    "[10/11/26, 19:12] Ben: and my backup: Pension Sonnhof, 180€ per night, sleeps 5, rating 4.0, Sonnhofweg 9, 5550 Radstadt, available 16-18 Jan 2027 only, breakfast included"
+  ],
+  "catalog": [
+    { "key": "price", "label": "Price per night", "type": "money", "better": "lower" },
+    { "key": "address", "label": "Address", "type": "location" },
+    { "key": "max_guests", "label": "Sleeps", "type": "number", "better": "higher" },
+    { "key": "stay_dates", "label": "Dates", "type": "date_range" },
+    { "key": "rating", "label": "Rating", "type": "number", "better": "higher" },
+    { "key": "free_cancellation", "label": "Free cancellation", "type": "bool" },
+    { "key": "breakfast_included", "label": "Breakfast included", "type": "bool" }
+  ],
+  "options": [
+    {
+      "anchor": "1) Chalet Edelweiss",
+      "locator": "CHF 420/night",
+      "title": { "v": "Chalet Edelweiss", "span": "Chalet Edelweiss" },
+      "fields": {
+        "price": { "v": { "amount": 420, "currency": "CHF", "per": "night" }, "span": "CHF 420/night" },
+        "address": { "v": "Dorfstrasse 12, 3920 Zermatt", "span": "Dorfstrasse 12, 3920 Zermatt" },
+        "max_guests": { "v": 8, "span": "sleeps 8" },
+        "stay_dates": { "v": { "from": "2027-01-15", "to": "2027-01-18" }, "span": "Jan 15-18 2027" },
+        "rating": { "v": 4.8, "span": "4.8★" },
+        "free_cancellation": { "v": true, "span": "Free cancellation until Jan 1" },
+        "breakfast_included": { "v": false, "span": "Breakfast not included" }
+      }
+    },
+    {
+      "anchor": "2) Alpenrose apartment",
+      "locator": "€310 a night",
+      "title": { "v": "Alpenrose apartment", "span": "Alpenrose apartment", "alt": ["Alpenrose"] },
+      "fields": {
+        "price": { "v": { "amount": 310, "currency": "EUR", "per": "night" }, "span": "€310 a night" },
+        "address": { "v": "Hauptstrasse 5, 6561 Ischgl, Austria", "span": "Hauptstrasse 5, 6561 Ischgl, Austria" },
+        "max_guests": { "v": 6, "span": "sleeps 6" },
+        "stay_dates": { "v": { "from": "2027-01-15", "to": "2027-01-18" }, "span": "Dates Jan 15–18" },
+        "rating": { "v": 4.5, "span": "rated 4.5" },
+        "free_cancellation": { "v": false, "span": "Non-refundable" },
+        "breakfast_included": { "v": true, "span": "breakfast included" }
+      }
+    },
+    {
+      "anchor": "Hotel Bergblick",
+      "locator": "290 eur/nt",
+      "title": { "v": "Hotel Bergblick", "span": "Hotel Bergblick" },
+      "fields": {
+        "price": { "v": { "amount": 290, "currency": "EUR", "per": "night" }, "span": "290 eur/nt" },
+        "address": { "v": "Bergweg 3, Lech", "span": "Bergweg 3, Lech" },
+        "max_guests": { "v": 4, "span": "sleeps 4" },
+        "stay_dates": { "v": { "from": "2027-01-15", "to": "2027-01-18" }, "span": "15/01/2027 - 18/01/2027" },
+        "rating": { "v": 4.2, "span": "4.2 stars" },
+        "free_cancellation": { "v": true, "span": "free cancelation" },
+        "breakfast_included": { "v": true, "span": "breakfast incl." }
+      }
+    },
+    {
+      "anchor": "3) cabin \"Fox Den\"",
+      "locator": "$260/night",
+      "title": { "v": "Fox Den", "span": "cabin \"Fox Den\"", "alt": ["cabin \"Fox Den\"", "\"Fox Den\"", "Fox Den cabin"] },
+      "fields": {
+        "price": { "v": { "amount": 260, "currency": "USD", "per": "night" }, "span": "$260/night" },
+        "address": { "v": null, "note": "Address not shown until booking" },
+        "max_guests": { "v": 10, "span": "sleeps 10" },
+        "stay_dates": { "v": { "from": "2027-01-15", "to": "2027-01-18" }, "span": "Jan 15-18 2027" },
+        "rating": { "v": null, "note": "no rating yet" },
+        "free_cancellation": { "v": true, "span": "free cancellation" },
+        "breakfast_included": { "v": null }
+      }
+    },
+    {
+      "anchor": "Pension Sonnhof",
+      "locator": "180€ per night",
+      "title": { "v": "Pension Sonnhof", "span": "Pension Sonnhof" },
+      "fields": {
+        "price": { "v": { "amount": 180, "currency": "EUR", "per": "night" }, "span": "180€ per night" },
+        "address": { "v": "Sonnhofweg 9, 5550 Radstadt", "span": "Sonnhofweg 9, 5550 Radstadt" },
+        "max_guests": { "v": 5, "span": "sleeps 5" },
+        "stay_dates": { "v": { "from": "2027-01-16", "to": "2027-01-18" }, "span": "16-18 Jan 2027" },
+        "rating": { "v": 4.0, "span": "rating 4.0" },
+        "free_cancellation": { "v": null },
+        "breakfast_included": { "v": true, "span": "breakfast included" }
+      }
+    }
+  ]
+}

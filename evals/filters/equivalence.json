@@ -1,0 +1,10 @@
+{
+  "_doc": "Accepted ops for ambiguous wording. A case label writes an op as '@name' to accept any op in the list.",
+  "@under":   { "ops": ["lt", "lte"], "wording": ["under", "below", "less than", "cheaper than", "within"] },
+  "@over":    { "ops": ["gt", "gte"], "wording": ["over", "above", "more than", "bigger than"] },
+  "@atleast": { "ops": ["gte"],       "wording": ["at least", "or more", "or higher", "minimum", "can handle", "for N people"] },
+  "@atmost":  { "ops": ["lte"],       "wording": ["at most", "max", "no more than", "up to", "or less"] },
+  "@count":   { "ops": ["eq", "gte"], "wording": ["2 bedrooms", "N bedrooms"] },
+  "@is":      { "ops": ["eq", "contains"], "wording": ["in <place>", "based in", "<value> food", "fully remote", "hybrid"] },
+  "@yes":     { "ops": ["eq"],        "wording": ["has X", "with X", "X included"] }
+}

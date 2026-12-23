@@ -1,0 +1,84 @@
+{
+  "id": "03-caterers-notes",
+  "domain": "vendors",
+  "format": "notes",
+  "notes": "4 wedding caterers from loose notes. Approximate and implied prices, missing address, a missing quote.",
+  "pasteLines": [
+    "catering notes - wedding 14 jun 2027 (~120 ppl)",
+    "",
+    "* Green Fork Catering — 58 USD pp, can do up to 150 guests. Kitchen at 410 Market St, Oakland CA. Lots of vegan options. 30% deposit. Free tasting for 2. Quote good till Dec 31 2026.",
+    "",
+    "* Mama Rosa's: $45/person buffet, max 200, 25% deposit, tasting costs extra ($75). no vegan menu. quote valid until 2027-01-15. 1802 Shattuck Ave, Berkeley",
+    "",
+    "* Saffron & Smoke -- 62/pp (they said dollars), max 120 guests, vegan: yes. deposit 50%!! tasting included. didnt get address. quote expires jan 31",
+    "",
+    "* Pacific Table — called, no written quote yet, ~$70 per head?? Up to 180 ppl. 95 Embarcadero, SF. vegan on request. deposit tbd."
+  ],
+  "catalog": [
+    { "key": "price", "label": "Price per person", "type": "money", "better": "lower" },
+    { "key": "address", "label": "Address", "type": "location" },
+    { "key": "max_guests", "label": "Max guests", "type": "number", "better": "higher" },
+    { "key": "quote_valid_until", "label": "Quote valid until", "type": "date" },
+    { "key": "vegan_options", "label": "Vegan options", "type": "bool" },
+    { "key": "deposit_percent", "label": "Deposit", "type": "number", "unit": "%", "better": "lower" },
+    { "key": "tasting_included", "label": "Tasting included", "type": "bool" }
+  ],
+  "options": [
+    {
+      "anchor": "* Green Fork Catering",
+      "locator": "58 USD pp",
+      "title": { "v": "Green Fork Catering", "span": "Green Fork Catering" },
+      "fields": {
+        "price": { "v": { "amount": 58, "currency": "USD", "per": "person" }, "span": "58 USD pp" },
+        "address": { "v": "410 Market St, Oakland CA", "span": "410 Market St, Oakland CA" },
+        "max_guests": { "v": 150, "span": "up to 150 guests" },
+        "quote_valid_until": { "v": "2026-12-31", "span": "Quote good till Dec 31 2026" },
+        "vegan_options": { "v": true, "span": "Lots of vegan options" },
+        "deposit_percent": { "v": 30, "span": "30% deposit" },
+        "tasting_included": { "v": true, "span": "Free tasting for 2" }
+      }
+    },
+    {
+      "anchor": "* Mama Rosa's",
+      "locator": "$45/person buffet",
+      "title": { "v": "Mama Rosa's", "span": "Mama Rosa's" },
+      "fields": {
+        "price": { "v": { "amount": 45, "currency": "USD", "per": "person" }, "span": "$45/person" },
+        "address": { "v": "1802 Shattuck Ave, Berkeley", "span": "1802 Shattuck Ave, Berkeley" },
+        "max_guests": { "v": 200, "span": "max 200" },
+        "quote_valid_until": { "v": "2027-01-15", "span": "quote valid until 2027-01-15" },
+        "vegan_options": { "v": false, "span": "no vegan menu" },
+        "deposit_percent": { "v": 25, "span": "25% deposit" },
+        "tasting_included": { "v": false, "span": "tasting costs extra ($75)" }
+      }
+    },
+    {
+      "anchor": "* Saffron & Smoke",
+      "locator": "62/pp (they said dollars)",
+      "title": { "v": "Saffron & Smoke", "span": "Saffron & Smoke" },
+      "fields": {
+        "price": { "v": { "amount": 62, "currency": "USD", "per": "person" }, "span": "62/pp (they said dollars)" },
+        "address": { "v": null, "note": "didnt get address" },
+        "max_guests": { "v": 120, "span": "max 120 guests" },
+        "quote_valid_until": { "v": "2027-01-31", "span": "quote expires jan 31" },
+        "vegan_options": { "v": true, "span": "vegan: yes" },
+        "deposit_percent": { "v": 50, "span": "deposit 50%" },
+        "tasting_included": { "v": true, "span": "tasting included" }
+      }
+    },
+    {
+      "anchor": "* Pacific Table",
+      "locator": "~$70 per head",
+      "title": { "v": "Pacific Table", "span": "Pacific Table" },
+      "fields": {
+        "price": { "v": { "amount": 70, "currency": "USD", "per": "person" }, "span": "~$70 per head", "alt": [null] },
+        "address": { "v": "95 Embarcadero, SF", "span": "95 Embarcadero, SF" },
+        "max_guests": { "v": 180, "span": "Up to 180 ppl" },
+        "quote_valid_until": { "v": null, "note": "no written quote yet" },
+        "vegan_options": { "v": true, "span": "vegan on request", "alt": [null] },
+        "deposit_percent": { "v": null, "note": "deposit tbd" },
+        "tasting_included": { "v": null }
+      }
+    }
+  ]
+}

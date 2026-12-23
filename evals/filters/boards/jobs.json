@@ -1,0 +1,14 @@
+{
+  "id": "jobs",
+  "title": "Job offers",
+  "currency": "USD",
+  "catalog": [
+    { "key": "salary", "label": "Base salary", "type": "money", "unit": "USD per year", "better": "higher" },
+    { "key": "remote_policy", "label": "Remote policy", "type": "text", "values": ["remote", "hybrid", "onsite"] },
+    { "key": "equity", "label": "Equity", "type": "bool" },
+    { "key": "vacation_days", "label": "Vacation days", "type": "number", "better": "higher" },
+    { "key": "team_size", "label": "Team size", "type": "number" },
+    { "key": "start_date", "label": "Start date", "type": "date" },
+    { "key": "city", "label": "City", "type": "text", "values": ["San Francisco", "Pittsburgh", "Dublin", "New York"] }
+  ]
+}

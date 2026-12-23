@@ -1,0 +1,15 @@
+{
+  "id": "homes",
+  "title": "Lisbon rentals",
+  "currency": "EUR",
+  "catalog": [
+    { "key": "price", "label": "Rent", "type": "money", "unit": "EUR per month", "better": "lower" },
+    { "key": "bedrooms", "label": "Bedrooms", "type": "number", "better": "higher" },
+    { "key": "area_m2", "label": "Area", "type": "number", "unit": "m2", "better": "higher" },
+    { "key": "neighborhood", "label": "Neighborhood", "type": "text", "values": ["Alfama", "Graça", "Belém", "Saldanha", "Campo de Ourique", "Parque das Nações"] },
+    { "key": "pets_allowed", "label": "Pets allowed", "type": "bool" },
+    { "key": "furnished", "label": "Furnished", "type": "bool" },
+    { "key": "parking", "label": "Parking", "type": "bool" },
+    { "key": "available_from", "label": "Available from", "type": "date" }
+  ]
+}

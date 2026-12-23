@@ -1,0 +1,44 @@
+{
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "fake": false,
+  "date": "2026-11-20T17:17:09.093Z",
+  "suite": "all",
+  "trials": 3,
+  "extraction": {
+    "mean": 0.9886039886039887,
+    "min": 0.9871794871794872,
+    "trials": [
+      0.9914529914529915,
+      0.9871794871794872,
+      0.9871794871794872
+    ]
+  },
+  "filters": {
+    "mean": 0.98,
+    "min": 0.98,
+    "trials": [
+      0.98,
+      0.98,
+      0.98
+    ]
+  },
+  "p95WallMs10": 9155.87270800001,
+  "costUsd": 0.0678856,
+  "calls": 258,
+  "pass": true,
+  "fingerprint": "756b17f9ef322c95",
+  "misses": [
+    "t1 01-homes-listing#6.title",
+    "t1 01-homes-listing#7.title",
+    "t1 j07",
+    "t2 01-homes-listing#6.title",
+    "t2 01-homes-listing#7.title",
+    "t2 05-saas-csv#3.sso",
+    "t2 j07",
+    "t3 01-homes-listing#6.title",
+    "t3 01-homes-listing#7.title",
+    "t3 05-saas-csv#3.sso",
+    "t3 j07"
+  ]
+}

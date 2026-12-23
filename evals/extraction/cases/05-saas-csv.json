@@ -1,0 +1,61 @@
+{
+  "id": "05-saas-csv",
+  "domain": "vendors",
+  "format": "csv",
+  "notes": "CSV control: 3 SaaS tools (fictional). Empty cells are expected nulls. Decimal comma in a quoted EUR price.",
+  "pasteLines": [
+    "Tool,Price,Billing,HQ,Max seats,Trial ends,SSO,API",
+    "Tasklane,$8,per user / month,\"San Francisco, CA\",,2026-12-01,Yes,Yes",
+    "Boardwise,10 USD,per user/month,,500,,No,Yes",
+    "Sprintly,\"€6,50\",per user per month,Berlin,250,2026-11-30,yes (enterprise plan only),no"
+  ],
+  "catalog": [
+    { "key": "price", "label": "Price", "type": "money", "better": "lower" },
+    { "key": "hq", "label": "HQ", "type": "location" },
+    { "key": "max_seats", "label": "Max seats", "type": "number", "better": "higher" },
+    { "key": "trial_ends", "label": "Trial ends", "type": "date" },
+    { "key": "sso", "label": "SSO", "type": "bool" },
+    { "key": "api_access", "label": "API", "type": "bool" }
+  ],
+  "options": [
+    {
+      "anchor": "Tasklane,",
+      "locator": "Tasklane,$8",
+      "title": { "v": "Tasklane", "span": "Tasklane" },
+      "fields": {
+        "price": { "v": { "amount": 8, "currency": "USD", "per": "user_month" }, "span": "$8,per user / month" },
+        "hq": { "v": "San Francisco, CA", "span": "San Francisco, CA" },
+        "max_seats": { "v": null },
+        "trial_ends": { "v": "2026-12-01", "span": "2026-12-01" },
+        "sso": { "v": true, "span": "Yes" },
+        "api_access": { "v": true, "span": "Yes" }
+      }
+    },
+    {
+      "anchor": "Boardwise,",
+      "locator": "Boardwise,10 USD",
+      "title": { "v": "Boardwise", "span": "Boardwise" },
+      "fields": {
+        "price": { "v": { "amount": 10, "currency": "USD", "per": "user_month" }, "span": "10 USD,per user/month" },
+        "hq": { "v": null },
+        "max_seats": { "v": 500, "span": "500" },
+        "trial_ends": { "v": null },
+        "sso": { "v": false, "span": "No" },
+        "api_access": { "v": true, "span": "Yes" }
+      }
+    },
+    {
+      "anchor": "Sprintly,",
+      "locator": "Sprintly,\"€6,50\"",
+      "title": { "v": "Sprintly", "span": "Sprintly" },
+      "fields": {
+        "price": { "v": { "amount": 6.5, "currency": "EUR", "per": "user_month" }, "span": "€6,50" },
+        "hq": { "v": "Berlin", "span": "Berlin" },
+        "max_seats": { "v": 250, "span": "250" },
+        "trial_ends": { "v": "2026-11-30", "span": "2026-11-30" },
+        "sso": { "v": true, "span": "yes (enterprise plan only)" },
+        "api_access": { "v": false, "span": "no" }
+      }
+    }
+  ]
+}

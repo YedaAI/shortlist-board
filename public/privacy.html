@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Privacy — Shortlist Board</title>
+    <link rel="stylesheet" href="/legal.css" />
+  </head>
+  <body>
+    <main>
+      <p><a href="/">← Shortlist Board</a></p>
+      <h1>Privacy note</h1>
+      <p class="updated">Last updated: December 22, 2026</p>
+      <p class="lead">Shortlist Board is a free, open-source demo. It has no accounts, no ads, no analytics and no cookies. This note says what the demo stores, for how long, and who receives it.</p>
+
+      <h2>Who runs this demo</h2>
+      <p>Yeda AI LLC, 7480 San Clemente Pl, Boca Raton, FL 33433, United States. For privacy questions, email <a href="mailto:privacy@yeda-ai.com">privacy@yeda-ai.com</a>.</p>
+
+      <h2>What we store and for how long</h2>
+
+      <h3>Your board</h3>
+      <ul>
+        <li>The board title, the attribute list, the saved filters and the options: each option's title, its values, its pros and cons, and the pasted text of that option (up to 4,000 characters).</li>
+        <li>Why: to show the board to you and to the people who have your group link.</li>
+        <li>How long: until 30 days after the owner's last edit. A group vote extends this by 30 days, but a board never lives more than 90 days after the owner's last edit. The owner can delete an option or the whole board at any time.</li>
+      </ul>
+
+      <h3>Votes</h3>
+      <ul>
+        <li>The display name that a voter types (1 to 40 characters), the vote (up or down), and a hash of a random voter id that the voter's browser keeps.</li>
+        <li>How long: the same as the board. Votes are deleted with the board.</li>
+      </ul>
+
+      <h3>Links</h3>
+      <p>The edit link and the group link each hold a random 128-bit token. We store only a hash of each token, not the token itself. The token is in the part of the link after <code>#</code>, which browsers do not send to other sites.</p>
+
+      <h3>Abuse and cost limits</h3>
+      <ul>
+        <li>To limit requests and demo AI cost per visitor, we keep a key made from your IP address, the date and a secret (an HMAC). We never store the raw IP address. A new key starts each day.</li>
+        <li>How long: 2 days.</li>
+      </ul>
+
+      <h3>Cost records</h3>
+      <ul>
+        <li>For each demo AI call: the model, the token counts, the cost and the time. No pasted text, no values, no names.</li>
+        <li>How long: 400 days, so that we can check the provider's bills.</li>
+      </ul>
+
+      <h3>Daily counts</h3>
+      <p>The number of boards created each day. These counts hold no content and no identifiers, and we keep them without a time limit.</p>
+
+      <h3>Logs</h3>
+      <p>Our server writes only event names, counts, timings, the model, token counts and cost. It never writes pasted text, a value, a link token, a key, a voter name or an IP address. Vercel processes request metadata, including your IP address, URL path, request time and status. We can access standard runtime logs for one day on our Vercel plan. See <a href="https://vercel.com/legal/privacy-notice">Vercel’s privacy notice</a> for its other uses of this data.</p>
+
+      <h2>What stays in your browser</h2>
+      <ul>
+        <li><strong>Local storage:</strong> the edit links and group links of boards you made in this browser, your voter id and your display name. They stay until you clear this site's data.</li>
+        <li><strong>Session storage, only if you tick the box:</strong> your own API key, for this browser tab only. Without the tick, the key stays in memory and goes when you close the page.</li>
+      </ul>
+
+      <h2>Who receives data</h2>
+      <ul>
+        <li><strong>Anthropic (AI provider).</strong> With the free demo AI, our server sends Anthropic the pasted text and your filter requests. Under its standard API policy, Anthropic deletes inputs and outputs within 30 days, subject to exceptions for law, abuse enforcement or a separate agreement. Its commercial terms prohibit training on customer content. With your own key, your browser sends requests directly to Anthropic under your own account and terms, and our server never receives your key. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic’s retention policy</a> and <a href="https://www.anthropic.com/legal/commercial-terms">commercial terms</a>.</li>
+        <li><strong>Vercel (hosting).</strong> Every request to this site goes through Vercel's global network. Our server functions run in the Washington, D.C. region, United States.</li>
+        <li><strong>Neon (database).</strong> Stores the data described above in the Washington, D.C. region, United States.</li>
+        <li><strong>OpenStreetMap Foundation, Nominatim (addresses to map points).</strong> When the board owner selects "Find map locations", our server sends the address text of each option to Nominatim. Nominatim gets the address text from our server, not your IP address.</li>
+        <li><strong>OpenStreetMap Foundation, tile server (map images).</strong> Your browser loads map images directly, so the tile server gets your IP address, the map area you look at and the address of this site. It does not get your board link.</li>
+      </ul>
+      <p>The AI provider does not get your IP address from the demo AI path. We do not sell data and we do not share it for advertising.</p>
+
+      <h2>Your choices</h2>
+      <ul>
+        <li>Paste only what you need. You can remove names, phone numbers and other personal details before you paste.</li>
+        <li>You can skip the AI: paste a table, or enter options by hand.</li>
+        <li>The board owner can edit or delete any option, delete the board, and make a new group link so that the old one stops working.</li>
+      </ul>
+
+      <h2>Legal basis and your rights</h2>
+      <p>Where the law requires a legal basis, we process your personal data as needed to provide the board functions you request. We rely on our legitimate interests to operate and protect the demo, prevent abuse and process incidental personal data that a board creator is authorized to include. Please remove personal details that your group does not need.</p>
+      <p>Depending on where you live, you may have rights to access, correct, delete, or obtain a copy of your personal data, to restrict or object to its use, and to complain to your data protection authority. Email <a href="mailto:privacy@yeda-ai.com">privacy@yeda-ai.com</a> to make a request. Tell us which board or information the request concerns without sending your edit link or API key. We may need to verify your identity before responding.</p>
+
+      <h2>Changes</h2>
+      <p>We will update this page when the demo changes what it stores or who receives it. The date at the top shows the last change.</p>
+
+      <p><a href="/terms.html">Demo terms</a></p>
+    </main>
+  </body>
+</html>

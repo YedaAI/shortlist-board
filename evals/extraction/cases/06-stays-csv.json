@@ -1,0 +1,61 @@
+{
+  "id": "06-stays-csv",
+  "domain": "stays",
+  "format": "csv",
+  "notes": "CSV control: 3 surf-trip stays. Quoted cells, empty cells as expected nulls, check-in and check-out in two columns.",
+  "pasteLines": [
+    "Name,Nightly rate,Address,Guests,Check-in,Check-out,Rating,Free cancellation",
+    "\"Casa do Mar\",\"€145\",\"Rua das Flores 10, Ericeira\",4,2027-05-01,2027-05-04,4.7,yes",
+    "Surf Lodge Ericeira,$160,,6,2027-05-01,2027-05-04,,no",
+    "\"Quinta Verde\",\"120 EUR\",\"Estrada da Ribeira 3, Mafra\",3,2027-05-02,2027-05-04,4.9,"
+  ],
+  "catalog": [
+    { "key": "price", "label": "Nightly rate", "type": "money", "better": "lower" },
+    { "key": "address", "label": "Address", "type": "location" },
+    { "key": "max_guests", "label": "Guests", "type": "number", "better": "higher" },
+    { "key": "stay_dates", "label": "Dates", "type": "date_range" },
+    { "key": "rating", "label": "Rating", "type": "number", "better": "higher" },
+    { "key": "free_cancellation", "label": "Free cancellation", "type": "bool" }
+  ],
+  "options": [
+    {
+      "anchor": "\"Casa do Mar\"",
+      "locator": "\"Casa do Mar\",\"€145\"",
+      "title": { "v": "Casa do Mar", "span": "Casa do Mar" },
+      "fields": {
+        "price": { "v": { "amount": 145, "currency": "EUR", "per": "night" }, "span": "€145" },
+        "address": { "v": "Rua das Flores 10, Ericeira", "span": "Rua das Flores 10, Ericeira" },
+        "max_guests": { "v": 4, "span": "4" },
+        "stay_dates": { "v": { "from": "2027-05-01", "to": "2027-05-04" }, "span": "2027-05-01,2027-05-04" },
+        "rating": { "v": 4.7, "span": "4.7" },
+        "free_cancellation": { "v": true, "span": "yes" }
+      }
+    },
+    {
+      "anchor": "Surf Lodge Ericeira,",
+      "locator": "Surf Lodge Ericeira,$160",
+      "title": { "v": "Surf Lodge Ericeira", "span": "Surf Lodge Ericeira" },
+      "fields": {
+        "price": { "v": { "amount": 160, "currency": "USD", "per": "night" }, "span": "$160" },
+        "address": { "v": null },
+        "max_guests": { "v": 6, "span": "6" },
+        "stay_dates": { "v": { "from": "2027-05-01", "to": "2027-05-04" }, "span": "2027-05-01,2027-05-04" },
+        "rating": { "v": null },
+        "free_cancellation": { "v": false, "span": "no" }
+      }
+    },
+    {
+      "anchor": "\"Quinta Verde\"",
+      "locator": "\"Quinta Verde\",\"120 EUR\"",
+      "title": { "v": "Quinta Verde", "span": "Quinta Verde" },
+      "fields": {
+        "price": { "v": { "amount": 120, "currency": "EUR", "per": "night" }, "span": "120 EUR" },
+        "address": { "v": "Estrada da Ribeira 3, Mafra", "span": "Estrada da Ribeira 3, Mafra" },
+        "max_guests": { "v": 3, "span": "3" },
+        "stay_dates": { "v": { "from": "2027-05-02", "to": "2027-05-04" }, "span": "2027-05-02,2027-05-04" },
+        "rating": { "v": 4.9, "span": "4.9" },
+        "free_cancellation": { "v": null }
+      }
+    }
+  ]
+}

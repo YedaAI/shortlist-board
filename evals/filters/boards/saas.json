@@ -1,0 +1,13 @@
+{
+  "id": "saas",
+  "title": "Project tracker tools",
+  "currency": "USD",
+  "catalog": [
+    { "key": "price", "label": "Price", "type": "money", "unit": "USD per user per month", "better": "lower" },
+    { "key": "max_seats", "label": "Max seats", "type": "number", "better": "higher" },
+    { "key": "sso", "label": "SSO", "type": "bool" },
+    { "key": "api_access", "label": "API access", "type": "bool" },
+    { "key": "trial_days", "label": "Free trial", "type": "number", "unit": "days", "better": "higher" },
+    { "key": "hq_country", "label": "HQ country", "type": "text", "values": ["United States", "Germany", "France", "Canada"] }
+  ]
+}

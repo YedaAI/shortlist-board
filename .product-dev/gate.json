@@ -1,0 +1,3 @@
+{"command": "scripts/run-tests.sh",
+ "scenarios": {"plan": "docs/architecture/EXECUTION_PLAN.md", "status": "memory/status.md", "tests": ["tests"]},
+ "pins": ["package.json", "package-lock.json", "vitest.config.ts", ".dependency-cruiser.cjs", "tsconfig.json", "eslint.config.js"]}

@@ -1,0 +1,14 @@
+{
+  "id": "stays",
+  "title": "Ski weekend stays",
+  "currency": "EUR",
+  "catalog": [
+    { "key": "price", "label": "Price per night", "type": "money", "unit": "EUR per night", "better": "lower" },
+    { "key": "max_guests", "label": "Sleeps", "type": "number", "better": "higher" },
+    { "key": "rating", "label": "Rating", "type": "number", "unit": "out of 5", "better": "higher" },
+    { "key": "free_cancellation", "label": "Free cancellation", "type": "bool" },
+    { "key": "breakfast_included", "label": "Breakfast included", "type": "bool" },
+    { "key": "check_in", "label": "Check-in", "type": "date" },
+    { "key": "distance_to_center_km", "label": "Distance to center", "type": "number", "unit": "km", "better": "lower" }
+  ]
+}
